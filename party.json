@@ -1,0 +1,37 @@
+{
+    "members": [
+        {
+            "nickname": "Brenito",
+            "isReadyToPlay": false,
+            "selectedCharacter": null,
+            "tag": "Brenito#HKAZOS"
+        },
+        {
+            "nickname": "Briocomaster",
+            "isReadyToPlay": false,
+            "selectedCharacter": null,
+            "tag": "Briocomaster#BENCOO"
+        },
+        {
+            "nickname": "Fingo",
+            "isReadyToPlay": false,
+            "selectedCharacter": null,
+            "tag": "Fingo#PPAFTV"
+        },
+        {
+            "nickname": "Vena",
+            "isReadyToPlay": false,
+            "selectedCharacter": null,
+            "tag": "Vena#WBMROO"
+        },
+        {
+            "nickname": "Budiz",
+            "isReadyToPlay": false,
+            "selectedCharacter": null,
+            "tag": "Budiz#KSUWTW"
+        }
+    ],
+    "limitOfPlayers": 6,
+    "masterTag": "Brenito#HKAZOS",
+    "sessionStatus": "Idle"
+}
